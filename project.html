@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品展示</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 作品卡片专属样式 */
+        .project-card {
+            text-align: left;
+            padding: 20px;
+        }
+        .project-img {
+            width: 100%;
+            height: 170px;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 16px;
+            background-color: #f0f4f9;
+        }
+        .project-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover .project-img img {
+            transform: scale(1.06);
+        }
+        .project-title {
+            font-size: 18px;
+            color: #111;
+            margin-bottom: 10px;
+        }
+        .project-desc {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+        .detail-btn {
+            display: inline-block;
+            padding: 7px 18px;
+            background: #165DFF;
+            color: #fff;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+        .detail-btn:hover {
+            background: #0047cc;
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <div class="nav" id="nav">
+        <div class="nav-content">
+            <a href="index.html">首页</a>
+            <a href="about.html">关于我</a>
+            <a href="skill.html" class="active">技能特长</a>
+        </div>
+    </div>
+
+    <!-- 主体内容 -->
+    <div class="main">
+        <div class="container">
+            <h2 class="title">作品项目展示</h2>
+            <p class="desc">我的作品项目展示</p>
+
+            <div class="grid">
+                <!-- 项目1 -->
+                <div class="card project-card">
+                    <div class="project-img">
+                        <img src="project1.jpg" alt="项目图片">
+                    </div>
+                    <h3 class="project-title">拓扑优化儿童滑步车</h3>
+                    <p class="project-desc">针对现有儿童滑步车结构多基于传统制造方式，导致造型表达受限、设计自由度不足等问题，引入拓扑优化工具，对其在产品结构生成与造型设计中的应用进行探索与验证。</p>
+                    <a href="#" class="detail-btn">点击查看详情</a>
+                </div>
+
+                <!-- 项目2 -->
+                <div class="card project-card">
+                    <div class="project-img">
+                        <img src="project2.jpg" alt="项目图片">
+                    </div>
+                    <h3 class="project-title">心理健康与冥想助手</h3>
+                    <p class="project-desc">不仅仅是一个智能硬件，更是一个7x24小时在线的、私密的、充满共情的个人心理伙伴。它通过最自然的语音交互，将专业的心理学方法（正念、CBT）融入日常生活，旨在为用户提供一个安全、便捷、有效的情绪出口和自我成长工具。</p>
+                    <a href="#" class="detail-btn">点击查看详情</a>
+                </div>
+
+                <!-- 项目3 -->
+                <div class="card project-card">
+                    <div class="project-img">
+                        <img src="project3.jpg" alt="项目图片">
+                    </div>
+                    <h3 class="project-title">肉苁蓉播种机</h3>
+                    <p class="project-desc">专为肉苁蓉种植设计的无人驾驶播种机，集成犁地开沟与软管播种系统，通过智能控制将播种软管精准送至梭梭树根部深度，实现种子的自动化深层投放。</p>
+                    <a href="#" class="detail-btn">点击查看详情</a>
+                </div>
+
+                <!-- 项目4 -->
+                <div class="card project-card">
+                    <div class="project-img">
+                        <img src="project4.jpg" alt="项目图片">
+                    </div>
+                    <h3 class="project-title">XXXXXX</h3>
+                    <p class="project-desc">XXXXXXXXXXXXXXXXXXXXXXXXXX</p>
+                    <a href="#" class="detail-btn">点击查看详情</a>
+                </div>
+            </div>
+
+            <a href="skill.html" class="btn" style="margin-top: 30px;">返回上一页</a>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <div class="footer">© 2025 个人介绍主页</div>
+
+    <script>
+        // 导航栏滚动变色效果
+        window.addEventListener('scroll', function(){
+            const nav = document.getElementById('nav');
+            if (window.scrollY > 30) {
+                nav.style.background = '#165DFF';
+                document.querySelectorAll('.nav-content a').forEach(item => {
+                    item.style.color = '#fff';
+                });
+            } else {
+                nav.style.background = '#fff';
+                document.querySelectorAll('.nav-content a').forEach(item => {
+                    item.style.color = '#444';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>个人经历</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav" id="nav">
+        <div class="nav-content">
+            <a href="index.html">首页</a>
+            <a href="about.html">关于我</a>
+            <a href="skill.html">技能特长</a>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="container">
+            <h2 class="title">个人经历详情</h2>
+            <p class="desc">学习与成长历程</p>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>高中阶段</h3>
+                    <p>就读于北京大学附属中学，在校期间认真完成学业，夯实文化课基础。</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>大学阶段</h3>
+                    <p>就读于中国农业大学，工业设计专业，参与项目练习，提升专业能力</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>研究生阶段</h3>
+                    <p>XXXXXXXXXXXX</p>
+                </div>
+            </div>
+            <a href="about.html" class="btn">返回上一页</a>
+        </div>
+    </div>
+
+    <div class="footer">© 2025 个人介绍主页</div>
+    <script>
+        window.addEventListener('scroll',function(){
+            const nav = document.getElementById('nav');
+            nav.style.background = window.scrollY>30 ? '#165DFF' : 'white';
+            document.querySelectorAll('.nav-content a').forEach(i=>{
+                i.style.color = window.scrollY>30 ? 'white' : '#444';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>技能详情</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav" id="nav">
+        <div class="nav-content">
+            <a href="index.html">首页</a>
+            <a href="about.html">关于我</a>
+            <a href="skill.html" class="active">技能特长</a>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="container">
+            <h2 class="title">专业技能详情</h2>
+            <p class="desc">技能掌握程度</p>
+            <div class="card">
+                <div class="progress-box">
+                    <span>solidworks</span>
+                    <div class="progress-bar"><div class="progress" id="p1"></div></div>
+                </div>
+                <div class="progress-box">
+                    <span>html</span>
+                    <div class="progress-bar"><div class="progress" id="p2"></div></div>
+                </div>
+                <div class="progress-box">
+                    <span>rhino</span>
+                    <div class="progress-bar"><div class="progress" id="p3"></div></div>
+                <div class="progress-box">
+                    <span>autodesk fusion</span>
+                    <div class="progress-bar"><div class="progress" id="p4"></div></div>
+                </div>
+                <div class="progress-box">
+                    <span>ps/illustrator</span>
+                    <div class="progress-bar"><div class="progress" id="p5"></div></div>
+                </div>
+                <div class="progress-box">
+                    <span>c语言</span>
+                    <div class="progress-bar"><div class="progress" id="p6"></div></div>
+                </div>
+            </div>
+            <a href="skill.html" class="btn">返回</a>
+        </div>
+    </div>
+
+    <div class="footer">© 2025 个人介绍主页</div>
+    <script>
+        // 动态效果2：技能进度条动画
+        window.onload = function(){
+            document.getElementById('p1').style.width = '90%';
+            document.getElementById('p2').style.width = '70%';
+            document.getElementById('p3').style.width = '80%';
+	    document.getElementById('p4').style.width = '70%';
+            document.getElementById('p5').style.width = '60%';
+            document.getElementById('p6').style.width = '50%';
+        };
+        window.addEventListener('scroll',function(){
+            const nav = document.getElementById('nav');
+            nav.style.background = window.scrollY>30 ? '#165DFF' : 'white';
+            document.querySelectorAll('.nav-content a').forEach(i=>{
+                i.style.color = window.scrollY>30 ? 'white' : '#444';
+            });
+        });
+    </script>
+</body>
+</html>

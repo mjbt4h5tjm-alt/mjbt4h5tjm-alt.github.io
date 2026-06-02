@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>关于我</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav" id="nav">
+        <div class="nav-content">
+            <a href="index.html">首页</a>
+            <a href="about.html" class="active">关于我</a>
+            <a href="skill.html">技能特长</a>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="container">
+            <h2 class="title">关于我</h2>
+            <p class="desc">个人简介与基本信息</p>
+            <div class="card">
+                <p>性格开朗，做事认真，热爱技术与设计，追求简约高效的做事风格。</p>
+                <p>具备工业设计基础、逻辑思维清晰，喜欢总结与分享。</p>
+                <a href="experience.html" class="btn">查看详细经历</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">© 2025 个人介绍主页</div>
+    <script>
+        window.addEventListener('scroll',function(){
+            const nav = document.getElementById('nav');
+            nav.style.background = window.scrollY>30 ? '#165DFF' : 'white';
+            document.querySelectorAll('.nav-content a').forEach(i=>{
+                i.style.color = window.scrollY>30 ? 'white' : '#444';
+            });
+        });
+    </script>
+</body>
+</html>

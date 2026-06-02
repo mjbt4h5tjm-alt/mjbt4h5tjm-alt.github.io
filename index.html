@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>个人主页</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航 -->
+    <div class="nav" id="nav">
+        <div class="nav-content">
+            <a href="index.html" class="active">首页</a>
+            <a href="about.html">关于我</a>
+            <a href="skill.html">技能特长</a>
+        </div>
+    </div>
+
+    <!-- 内容 -->
+    <div class="main">
+        <div class="container">
+            <div class="card">
+                <!-- 圆形头像框 -->
+                <div class="avatar">
+                    <img src="avatar.jpg" alt="个人头像">
+                </div>
+
+                <h1 class="title">你好，我是舒贝宁</h1>
+                <p class="desc">个人介绍</p>
+                <p>欢迎来到我的个人介绍主页，这里记录了我的经历、技能与作品</p>
+                <div class="grid">
+                    <div class="card"><a href="about.html">了解我的经历</a></div>
+                    <div class="card"><a href="skill.html">查看我的技能</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">© 2025 个人介绍主页</div>
+
+    <script>
+        // 动态效果1：导航栏滚动变色
+        window.addEventListener('scroll', function(){
+            const nav = document.getElementById('nav');
+            if (window.scrollY > 30) {
+                nav.style.background = '#165DFF';
+                nav.style.color = 'white';
+                document.querySelectorAll('.nav-content a').forEach(a => {
+                    a.style.color = 'white';
+                });
+            } else {
+                nav.style.background = 'white';
+                document.querySelectorAll('.nav-content a').forEach(a => {
+                    a.style.color = '#444';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
